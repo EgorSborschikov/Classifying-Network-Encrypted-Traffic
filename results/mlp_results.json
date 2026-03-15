@@ -1,0 +1,7 @@
+{
+  "model": "MLP",
+  "accuracy": 0.9354,
+  "f1": 0.9516,
+  "training_time": 900.0,
+  "params": 21286
+}
